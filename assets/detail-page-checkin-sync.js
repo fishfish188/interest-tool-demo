@@ -230,9 +230,9 @@
 
   const style = document.createElement("style");
   style.textContent = `
-    @font-face { font-family: "JiangChengYuanTi"; src: url("assets/fonts/JiangChengYuanTi-400.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
-    @font-face { font-family: "JiangChengYuanTi"; src: url("assets/fonts/JiangChengYuanTi-500.ttf") format("truetype"); font-weight: 500; font-style: normal; font-display: swap; }
-    @font-face { font-family: "JiangChengYuanTi"; src: url("assets/fonts/JiangChengYuanTi-600.ttf") format("truetype"); font-weight: 600; font-style: normal; font-display: swap; }
+    @font-face { font-family: "JiangChengYuanTi"; src: url("assets/fonts/JiangChengYuanTi-400.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+    @font-face { font-family: "JiangChengYuanTi"; src: url("assets/fonts/JiangChengYuanTi-500.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
+    @font-face { font-family: "JiangChengYuanTi"; src: url("assets/fonts/JiangChengYuanTi-600.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
     :root { --page: #FDF5EA; --ink: #100F0F; --yellow: #FCD611; --label-yellow: #FDDE19; --green: #CDF12D; --blue: #10D8FD; --card-border: 2px solid #100F0F; --card-shadow: 2px 2px 0px #100F0F; }
     * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
     html, body { min-height: 100%; background: var(--page); color: var(--ink); font-family: "JiangChengYuanTi", YouYuan, "幼圆", "Microsoft YaHei", sans-serif; letter-spacing: 0; }

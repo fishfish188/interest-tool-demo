@@ -2,13 +2,15 @@
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8">
+  <link rel="preload" href="assets/fonts/JiangChengYuanTi-400.woff2" as="font" type="font/woff2" crossorigin>
+  <script defer src="assets/navigation-performance.js"></script>
   <link rel="stylesheet" href="assets/scrollbars.css">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>全部打卡/记录</title>
   <style>
-    @font-face { font-family: "JiangChengYuanTi"; src: url("assets/fonts/JiangChengYuanTi-400.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
-    @font-face { font-family: "JiangChengYuanTi"; src: url("assets/fonts/JiangChengYuanTi-500.ttf") format("truetype"); font-weight: 500; font-style: normal; font-display: swap; }
-    @font-face { font-family: "JiangChengYuanTi"; src: url("assets/fonts/JiangChengYuanTi-600.ttf") format("truetype"); font-weight: 600; font-style: normal; font-display: swap; }
+    @font-face { font-family: "JiangChengYuanTi"; src: url("assets/fonts/JiangChengYuanTi-400.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+    @font-face { font-family: "JiangChengYuanTi"; src: url("assets/fonts/JiangChengYuanTi-500.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
+    @font-face { font-family: "JiangChengYuanTi"; src: url("assets/fonts/JiangChengYuanTi-600.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
     :root { --page: #FDF5EA; --ink: #100F0F; --yellow: #FCD611; --green: #CDF12D; --card-border: 2px solid #100F0F; --card-shadow: 2px 2px 0 #100F0F; }
     * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
     html, body { min-height: 100%; background: var(--page); color: var(--ink); font-family: "JiangChengYuanTi", YouYuan, "幼圆", sans-serif; letter-spacing: 0; }
